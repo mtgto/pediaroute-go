@@ -20,7 +20,7 @@ jobs:
       - uses: actions/checkout@v7.0.1
       - name: Set up Docker Buildx
         uses: docker/setup-buildx-action@v4.4.1
-      - uses: aws-actions/configure-aws-credentials@v6.3.0
+      - uses: aws-actions/configure-aws-credentials@v6.3.2
         with:
           role-to-assume: arn:aws:iam::698568974403:role/github-pediaroute
           aws-region: us-east-1
